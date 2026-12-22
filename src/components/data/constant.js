@@ -61,7 +61,7 @@ export const skills = [
 ];
 
 export const education = [
-  { id: 1, img: uomImage, school: "University of Malakand (UOM)", date: "Sep 2023 - Sep 2026", grade: "3.25 CGPA", desc: "Built a strong foundation in programming, algorithms, data structures, and software engineering through coursework and practical projects.", degree: "Bachelor of Science in Computer Science" },
+  { id: 1, img: uomImage, school: "University of Malakand (UOM)", date: "Sep 2023 - Sep 2026", grade: "3.08 CGPA", desc: "Built a strong foundation in programming, algorithms, data structures, and software engineering through coursework and practical projects.", degree: "Bachelor of Science in Computer Science" },
   { id: 2, img: gdcgImage, school: "GDC Gulabad Dir Lower", date: "Sep 2021 - July 2022", grade: "70%", desc: "Completed Intermediate in Computer Science with a strong foundation in computer science and programming concepts.", degree: "Intermediate in Computer Science (ICS)" },
   { id: 3, img: ghsspImage, school: "GHSS Pingal Dir Lower", date: "Apr 2019 - Apr 2020", grade: "75%", desc: "Completed Matriculation in Science with a strong academic foundation.", degree: "Matric in Science" },
 ];
